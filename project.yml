@@ -1,0 +1,14 @@
+name: FlipperSearch
+options:
+  bundleIdPrefix: com.flippersearch
+targets:
+  FlipperSearch:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: "Necesario para conectar con el Flipper Zero por Bluetooth y enviar resultados de búsqueda."
